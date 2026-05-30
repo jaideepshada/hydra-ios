@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'Hydra' in project 'Hydra'
+➜ Explicit dependency on target 'HydraWidgets' in project 'Hydra'
+Target 'HydraWidgets' in project 'Hydra' (no dependencies)

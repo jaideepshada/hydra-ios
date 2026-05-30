@@ -1,0 +1,219 @@
+{
+  "" : {
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Hydra-primary.dia",
+    "emit-module-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Hydra-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Hydra-primary-emit-module.dia",
+    "pch" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Hydra-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Hydra-primary.swiftdeps"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/ContentView.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Extensions/Extensions.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Extensions.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Extensions.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Extensions.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Extensions.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Extensions.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Extensions.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Extensions.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/Extensions~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/HydraApp.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydraApp.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydraApp.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydraApp.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydraApp.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydraApp.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydraApp.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydraApp.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydraApp~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Models/DailyLog.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DailyLog.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DailyLog.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DailyLog.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DailyLog.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DailyLog.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DailyLog.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DailyLog.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DailyLog~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Models/UserSettings.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/UserSettings.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/UserSettings.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/UserSettings.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/UserSettings.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/UserSettings.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/UserSettings.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/UserSettings.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/UserSettings~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Models/WaterEntry.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WaterEntry.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WaterEntry.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WaterEntry.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WaterEntry.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WaterEntry.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WaterEntry.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WaterEntry.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WaterEntry~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Notifications/NotificationManager.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/NotificationManager.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/NotificationManager.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/NotificationManager.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/NotificationManager.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/NotificationManager.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/NotificationManager.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/NotificationManager.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/NotificationManager~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Services/AppSettings.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Services/HapticService.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HapticService.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HapticService.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HapticService.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HapticService.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HapticService.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HapticService.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HapticService.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HapticService~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Services/HydrationService.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydrationService.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydrationService.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydrationService.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydrationService.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydrationService.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydrationService.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydrationService.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HydrationService~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Services/WidgetSyncService.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WidgetSyncService.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WidgetSyncService.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WidgetSyncService.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WidgetSyncService.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WidgetSyncService.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WidgetSyncService.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WidgetSyncService.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/WidgetSyncService~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/ViewModels/AnalyticsViewModel.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/ViewModels/DashboardViewModel.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardViewModel.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardViewModel.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardViewModel.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardViewModel.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardViewModel.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardViewModel.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardViewModel.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardViewModel~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Views/Analytics/AnalyticsView.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Views/Components/SharedComponents.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SharedComponents.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SharedComponents.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SharedComponents.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SharedComponents.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SharedComponents.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SharedComponents.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SharedComponents.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SharedComponents~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Views/Dashboard/DashboardView.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardView.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardView.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardView.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardView.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardView.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardView.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardView.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/DashboardView~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Views/Dashboard/QuickAddSection.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/QuickAddSection.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/QuickAddSection.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/QuickAddSection.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/QuickAddSection.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/QuickAddSection.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/QuickAddSection.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/QuickAddSection.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/QuickAddSection~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Views/Dashboard/StudyModeBanner.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/StudyModeBanner.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/StudyModeBanner.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/StudyModeBanner.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/StudyModeBanner.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/StudyModeBanner.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/StudyModeBanner.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/StudyModeBanner.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/StudyModeBanner~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Views/History/HistoryView.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HistoryView.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HistoryView.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HistoryView.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HistoryView.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HistoryView.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HistoryView.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HistoryView.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/HistoryView~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Views/Onboarding/OnboardingView.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/OnboardingView.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/OnboardingView.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/OnboardingView.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/OnboardingView.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/OnboardingView.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/OnboardingView.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/OnboardingView.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/OnboardingView~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Views/Settings/SettingsView.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  }
+}

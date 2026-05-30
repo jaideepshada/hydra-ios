@@ -1,0 +1,49 @@
+{
+  "" : {
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets-primary.dia",
+    "emit-module-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets-primary-emit-module.dia",
+    "pch" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets-primary.swiftdeps"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/HydraWidgets/HydraWidgets.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraWidgets~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/HydraWidgets/Models/WidgetDataProvider.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/WidgetDataProvider.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/WidgetDataProvider.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/WidgetDataProvider.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/WidgetDataProvider.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/WidgetDataProvider.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/WidgetDataProvider.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/WidgetDataProvider.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/WidgetDataProvider~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/HydraWidgets/Views/HydraHomeWidgetView.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraHomeWidgetView.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraHomeWidgetView.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraHomeWidgetView.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraHomeWidgetView.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraHomeWidgetView.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraHomeWidgetView.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraHomeWidgetView.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraHomeWidgetView~partial.swiftmodule"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/HydraWidgets/Views/HydraLockScreenView.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraLockScreenView.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraLockScreenView.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraLockScreenView.dia",
+    "index-unit-output-path" : "/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraLockScreenView.o",
+    "llvm-bc" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraLockScreenView.bc",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraLockScreenView.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraLockScreenView.swiftdeps",
+    "swiftmodule" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/HydraWidgets.build/Objects-normal/arm64/HydraLockScreenView~partial.swiftmodule"
+  }
+}

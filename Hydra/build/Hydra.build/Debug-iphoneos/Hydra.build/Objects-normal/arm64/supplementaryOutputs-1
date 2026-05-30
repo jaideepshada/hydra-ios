@@ -1,0 +1,23 @@
+{
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Services/AppSettings.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.dia",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AppSettings.swiftdeps"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/ViewModels/AnalyticsViewModel.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.dia",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsViewModel.swiftdeps"
+  },
+  "/Users/jerry/Downloads/Hydra/Hydra/Hydra/Views/Analytics/AnalyticsView.swift" : {
+    "const-values" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.swiftconstvalues",
+    "dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.d",
+    "diagnostics" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.dia",
+    "object" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.o",
+    "swift-dependencies" : "/Users/jerry/Downloads/Hydra/Hydra/build/Hydra.build/Debug-iphoneos/Hydra.build/Objects-normal/arm64/AnalyticsView.swiftdeps"
+  }
+}

@@ -1,0 +1,630 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		034043A01B5AD503AFA594CF /* HydrationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BAC80E532B23B65424B546A /* HydrationService.swift */; };
+		04E63640EC64A982B545BB4E /* WidgetSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A325828377CABC30A1ACBF8B /* WidgetSyncService.swift */; };
+		149A7B8FD8197D0E56732E73 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D5C2AF52F57D3662DDFB13F /* DashboardView.swift */; };
+		19DDF48BA86114BEB55D4949 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B625E74EA19B3547C6A7D022 /* HistoryView.swift */; };
+		2ABE41AC52F31B7B07E4CEC1 /* UserSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B048ADAD7CD32847B47BF7 /* UserSettings.swift */; };
+		37C050018C3ADF30BFECBDCE /* WidgetDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBDE0705C51F51A67B4B25A /* WidgetDataProvider.swift */; };
+		3E8DF4458CE1434855D6943F /* WaterEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD6386C1EFA2EADF23A1D89C /* WaterEntry.swift */; };
+		42101765DC1B6EA72A840880 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49BDF7C399565A1881C45085 /* AppSettings.swift */; };
+		429725957BAC1AE921AE1EF8 /* HydraWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = F54A298D19067F5A2FBED798 /* HydraWidgets.swift */; };
+		451BE673817A2710F5B5D886 /* HydraWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AC4FAD5F629E98A001B09DF0 /* HydraWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4627DD33C1FCA188ED527484 /* AnalyticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A53FEC88AFC55CB00543A193 /* AnalyticsViewModel.swift */; };
+		587CE0A09BE048F5036FD0BD /* HydraLockScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A35411741CD3EC37D929DFCC /* HydraLockScreenView.swift */; };
+		5BDD0C45D4E65C995A4A4793 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A4C232F3329D948896D77A7 /* DashboardViewModel.swift */; };
+		5D7B6ADFFA3EF5057215603F /* HydraHomeWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95B024ED21F277B34CC4B68E /* HydraHomeWidgetView.swift */; };
+		66B4A7DD8FC2E184662FDBDE /* QuickAddSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4C0F9D718CDA87C76D439E /* QuickAddSection.swift */; };
+		74ACDDC1C9DE2C9CA0BFEB36 /* DailyLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91FD1B86CED7586021E1260B /* DailyLog.swift */; };
+		79737CAAA3DE2606E5C3AC83 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58072B6E1746AA5ECA334BDC /* Extensions.swift */; };
+		7A1642BA1943AB600FC12B41 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D989BC9653465D49537996BF /* AnalyticsView.swift */; };
+		8491841785455D07F123094C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF01E373792803C6C8116394 /* SettingsView.swift */; };
+		8518E119D7F650B591A80DBC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A8DD80AACCDB231BA77E061 /* ContentView.swift */; };
+		91D470DDFC90F702F6B2C053 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA7F3A7E4BE4370CFF642769 /* SharedComponents.swift */; };
+		AF72900BF5CF0049DD77EC13 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9222A24E49EF358E20D0F20 /* OnboardingView.swift */; };
+		B3C7F5B9E4684EB49AD528F4 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC377ACF1C4C9B8E91D876E3 /* NotificationManager.swift */; };
+		BC39DD467E4113D83B6BE67E /* StudyModeBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0B564327406B9DA051326D1 /* StudyModeBanner.swift */; };
+		C2790C181BBC4B66B3BC4B00 /* HydraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16A382A02931341993B52ECF /* HydraApp.swift */; };
+		D5A1CA04B5500376AA23C033 /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDC1B2C27EB531869864FE77 /* HapticService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4F9DC51EC54E35FFE2A6E247 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E34BD232AFC7CAFAAEA3281C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7CC1E0C98970949D8B7A94B1;
+			remoteInfo = HydraWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		60D74E4BBA6515DBB2A3E1FB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				451BE673817A2710F5B5D886 /* HydraWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		16A382A02931341993B52ECF /* HydraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydraApp.swift; sourceTree = "<group>"; };
+		1A4C232F3329D948896D77A7 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		1BAC80E532B23B65424B546A /* HydrationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydrationService.swift; sourceTree = "<group>"; };
+		3395D07F406C6EC25BDE97C8 /* HydraWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HydraWidgets.entitlements; sourceTree = "<group>"; };
+		5C3ABEF12D4402A1C1B417E9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3D5C2AF52F57D3662DDFB13F /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3F38AD3B8C8499CA5E877CC1 /* Hydra.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hydra.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		49BDF7C399565A1881C45085 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		58072B6E1746AA5ECA334BDC /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		6A8DD80AACCDB231BA77E061 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7E4C0F9D718CDA87C76D439E /* QuickAddSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAddSection.swift; sourceTree = "<group>"; };
+		91FD1B86CED7586021E1260B /* DailyLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyLog.swift; sourceTree = "<group>"; };
+		95B024ED21F277B34CC4B68E /* HydraHomeWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydraHomeWidgetView.swift; sourceTree = "<group>"; };
+		A325828377CABC30A1ACBF8B /* WidgetSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSyncService.swift; sourceTree = "<group>"; };
+		A35411741CD3EC37D929DFCC /* HydraLockScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydraLockScreenView.swift; sourceTree = "<group>"; };
+		A53FEC88AFC55CB00543A193 /* AnalyticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsViewModel.swift; sourceTree = "<group>"; };
+		A7B048ADAD7CD32847B47BF7 /* UserSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettings.swift; sourceTree = "<group>"; };
+		AC4FAD5F629E98A001B09DF0 /* HydraWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HydraWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF01E373792803C6C8116394 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B25000FEB173CDC6DD37032C /* Hydra.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Hydra.entitlements; sourceTree = "<group>"; };
+		B625E74EA19B3547C6A7D022 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		BCBDE0705C51F51A67B4B25A /* WidgetDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetDataProvider.swift; sourceTree = "<group>"; };
+		CD6386C1EFA2EADF23A1D89C /* WaterEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterEntry.swift; sourceTree = "<group>"; };
+		D989BC9653465D49537996BF /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsView.swift; sourceTree = "<group>"; };
+		DC377ACF1C4C9B8E91D876E3 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		E0B564327406B9DA051326D1 /* StudyModeBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyModeBanner.swift; sourceTree = "<group>"; };
+		E9222A24E49EF358E20D0F20 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		EA7F3A7E4BE4370CFF642769 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		F54A298D19067F5A2FBED798 /* HydraWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydraWidgets.swift; sourceTree = "<group>"; };
+		FDC1B2C27EB531869864FE77 /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		051424661B2A0522A660E159 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				58072B6E1746AA5ECA334BDC /* Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		0CAF7476463185E415B000AB /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A53FEC88AFC55CB00543A193 /* AnalyticsViewModel.swift */,
+				1A4C232F3329D948896D77A7 /* DashboardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		101BA383B9587C85AF0EE290 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AF01E373792803C6C8116394 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		1EFC55455C6B38BE7606BD4A /* Hydra */ = {
+			isa = PBXGroup;
+			children = (
+				6A8DD80AACCDB231BA77E061 /* ContentView.swift */,
+				B25000FEB173CDC6DD37032C /* Hydra.entitlements */,
+				5C3ABEF12D4402A1C1B417E9 /* Info.plist */,
+				16A382A02931341993B52ECF /* HydraApp.swift */,
+				051424661B2A0522A660E159 /* Extensions */,
+				66B280B719FC5087E0052ED4 /* Models */,
+				ED2FE3C5273BFF87A8C600E5 /* Notifications */,
+				3D72C76AEAD0E7D3B841281B /* Services */,
+				0CAF7476463185E415B000AB /* ViewModels */,
+				532943FD76D4A0F5E91F9BE3 /* Views */,
+			);
+			path = Hydra;
+			sourceTree = "<group>";
+		};
+		254B171105D870B612C6A290 /* HydraWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				3395D07F406C6EC25BDE97C8 /* HydraWidgets.entitlements */,
+				39B4A2C1D6EDE2B1C2A34567 /* Info.plist */,
+				F54A298D19067F5A2FBED798 /* HydraWidgets.swift */,
+				53F45DF97E0D3C568ECB687F /* Models */,
+				79F2D482585874ECA976B645 /* Views */,
+			);
+			path = HydraWidgets;
+			sourceTree = "<group>";
+		};
+		3D72C76AEAD0E7D3B841281B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				49BDF7C399565A1881C45085 /* AppSettings.swift */,
+				FDC1B2C27EB531869864FE77 /* HapticService.swift */,
+				1BAC80E532B23B65424B546A /* HydrationService.swift */,
+				A325828377CABC30A1ACBF8B /* WidgetSyncService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		42DBF8BA316069887FDC1D61 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				D989BC9653465D49537996BF /* AnalyticsView.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		4466CE948FF04CACCA26FB58 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				3D5C2AF52F57D3662DDFB13F /* DashboardView.swift */,
+				7E4C0F9D718CDA87C76D439E /* QuickAddSection.swift */,
+				E0B564327406B9DA051326D1 /* StudyModeBanner.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		532943FD76D4A0F5E91F9BE3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				42DBF8BA316069887FDC1D61 /* Analytics */,
+				66C915B60FA4DBCCB76A0361 /* Components */,
+				4466CE948FF04CACCA26FB58 /* Dashboard */,
+				D124B5BCF806A0A4F2711D99 /* History */,
+				83CABC876C0386916E29545F /* Onboarding */,
+				101BA383B9587C85AF0EE290 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		53F45DF97E0D3C568ECB687F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BCBDE0705C51F51A67B4B25A /* WidgetDataProvider.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		548DB36F8C5205BBA6E55104 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3F38AD3B8C8499CA5E877CC1 /* Hydra.app */,
+				AC4FAD5F629E98A001B09DF0 /* HydraWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		66B280B719FC5087E0052ED4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				91FD1B86CED7586021E1260B /* DailyLog.swift */,
+				A7B048ADAD7CD32847B47BF7 /* UserSettings.swift */,
+				CD6386C1EFA2EADF23A1D89C /* WaterEntry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		66C915B60FA4DBCCB76A0361 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				EA7F3A7E4BE4370CFF642769 /* SharedComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		79F2D482585874ECA976B645 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				95B024ED21F277B34CC4B68E /* HydraHomeWidgetView.swift */,
+				A35411741CD3EC37D929DFCC /* HydraLockScreenView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		83CABC876C0386916E29545F /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				E9222A24E49EF358E20D0F20 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		9EB2F07F43552FDCE82200AF = {
+			isa = PBXGroup;
+			children = (
+				1EFC55455C6B38BE7606BD4A /* Hydra */,
+				254B171105D870B612C6A290 /* HydraWidgets */,
+				548DB36F8C5205BBA6E55104 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D124B5BCF806A0A4F2711D99 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				B625E74EA19B3547C6A7D022 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		ED2FE3C5273BFF87A8C600E5 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				DC377ACF1C4C9B8E91D876E3 /* NotificationManager.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7BDFF0B1921445BE7BC98E56 /* Hydra */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BCE7E79F38FFBD9D312A454 /* Build configuration list for PBXNativeTarget "Hydra" */;
+			buildPhases = (
+				E1A56A65F321E6A218812E07 /* Sources */,
+				60D74E4BBA6515DBB2A3E1FB /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9B7012E79ED21FBAF443C10E /* PBXTargetDependency */,
+			);
+			name = Hydra;
+			packageProductDependencies = (
+			);
+			productName = Hydra;
+			productReference = 3F38AD3B8C8499CA5E877CC1 /* Hydra.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7CC1E0C98970949D8B7A94B1 /* HydraWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6F2A597A11C76563528859E0 /* Build configuration list for PBXNativeTarget "HydraWidgets" */;
+			buildPhases = (
+				0D770FAA0A7F6B39145EDA8B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HydraWidgets;
+			packageProductDependencies = (
+			);
+			productName = HydraWidgets;
+			productReference = AC4FAD5F629E98A001B09DF0 /* HydraWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E34BD232AFC7CAFAAEA3281C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 81DD3BCD2956C68537A07FD6 /* Build configuration list for PBXProject "Hydra" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9EB2F07F43552FDCE82200AF;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 548DB36F8C5205BBA6E55104 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7BDFF0B1921445BE7BC98E56 /* Hydra */,
+				7CC1E0C98970949D8B7A94B1 /* HydraWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0D770FAA0A7F6B39145EDA8B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D7B6ADFFA3EF5057215603F /* HydraHomeWidgetView.swift in Sources */,
+				587CE0A09BE048F5036FD0BD /* HydraLockScreenView.swift in Sources */,
+				429725957BAC1AE921AE1EF8 /* HydraWidgets.swift in Sources */,
+				37C050018C3ADF30BFECBDCE /* WidgetDataProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1A56A65F321E6A218812E07 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A1642BA1943AB600FC12B41 /* AnalyticsView.swift in Sources */,
+				4627DD33C1FCA188ED527484 /* AnalyticsViewModel.swift in Sources */,
+				42101765DC1B6EA72A840880 /* AppSettings.swift in Sources */,
+				8518E119D7F650B591A80DBC /* ContentView.swift in Sources */,
+				74ACDDC1C9DE2C9CA0BFEB36 /* DailyLog.swift in Sources */,
+				149A7B8FD8197D0E56732E73 /* DashboardView.swift in Sources */,
+				5BDD0C45D4E65C995A4A4793 /* DashboardViewModel.swift in Sources */,
+				79737CAAA3DE2606E5C3AC83 /* Extensions.swift in Sources */,
+				D5A1CA04B5500376AA23C033 /* HapticService.swift in Sources */,
+				19DDF48BA86114BEB55D4949 /* HistoryView.swift in Sources */,
+				C2790C181BBC4B66B3BC4B00 /* HydraApp.swift in Sources */,
+				034043A01B5AD503AFA594CF /* HydrationService.swift in Sources */,
+				B3C7F5B9E4684EB49AD528F4 /* NotificationManager.swift in Sources */,
+				AF72900BF5CF0049DD77EC13 /* OnboardingView.swift in Sources */,
+				66B4A7DD8FC2E184662FDBDE /* QuickAddSection.swift in Sources */,
+				8491841785455D07F123094C /* SettingsView.swift in Sources */,
+				91D470DDFC90F702F6B2C053 /* SharedComponents.swift in Sources */,
+				BC39DD467E4113D83B6BE67E /* StudyModeBanner.swift in Sources */,
+				2ABE41AC52F31B7B07E4CEC1 /* UserSettings.swift in Sources */,
+				3E8DF4458CE1434855D6943F /* WaterEntry.swift in Sources */,
+				04E63640EC64A982B545BB4E /* WidgetSyncService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9B7012E79ED21FBAF443C10E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7CC1E0C98970949D8B7A94B1 /* HydraWidgets */;
+			targetProxy = 4F9DC51EC54E35FFE2A6E247 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0E90B69142CE05BB75A68EAC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3A3F68ADF7AC6D7D92089A5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HydraWidgets/HydraWidgets.entitlements;
+				DEVELOPMENT_TEAM = AK36H42768;
+				INFOPLIST_FILE = HydraWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Hydra Widgets";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jerry.hydra.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3C858D935878A6F008D0C59C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HydraWidgets/HydraWidgets.entitlements;
+				DEVELOPMENT_TEAM = AK36H42768;
+				INFOPLIST_FILE = HydraWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Hydra Widgets";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jerry.hydra.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		428C70979808DC7F753EC534 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Hydra/Hydra.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = AK36H42768;
+				INFOPLIST_FILE = Hydra/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Hydra;
+				INFOPLIST_KEY_CFBundleShortVersionString = "1.0";
+				INFOPLIST_KEY_CFBundleVersion = "1";
+				INFOPLIST_KEY_CFBundleURLTypes = "<array>\n  <dict>\n    <key>CFBundleURLName</key>\n    <string>com.hydra.app</string>\n    <key>CFBundleURLSchemes</key>\n    <array>\n      <string>hydra</string>\n    </array>\n  </dict>\n</array>\n";
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "Hydra uses notifications to remind you to drink water throughout the day.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jerry.hydra;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6D0CF69284C5D3CF2ACAA5ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8C9D8838878D4675F80D6902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Hydra/Hydra.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = AK36H42768;
+				INFOPLIST_FILE = Hydra/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Hydra;
+				INFOPLIST_KEY_CFBundleShortVersionString = "1.0";
+				INFOPLIST_KEY_CFBundleVersion = "1";
+				INFOPLIST_KEY_CFBundleURLTypes = "<array>\n  <dict>\n    <key>CFBundleURLName</key>\n    <string>com.hydra.app</string>\n    <key>CFBundleURLSchemes</key>\n    <array>\n      <string>hydra</string>\n    </array>\n  </dict>\n</array>\n";
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "Hydra uses notifications to remind you to drink water throughout the day.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jerry.hydra;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5BCE7E79F38FFBD9D312A454 /* Build configuration list for PBXNativeTarget "Hydra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C9D8838878D4675F80D6902 /* Debug */,
+				428C70979808DC7F753EC534 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6F2A597A11C76563528859E0 /* Build configuration list for PBXNativeTarget "HydraWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A3F68ADF7AC6D7D92089A5E /* Debug */,
+				3C858D935878A6F008D0C59C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		81DD3BCD2956C68537A07FD6 /* Build configuration list for PBXProject "Hydra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E90B69142CE05BB75A68EAC /* Debug */,
+				6D0CF69284C5D3CF2ACAA5ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E34BD232AFC7CAFAAEA3281C /* Project object */;
+}

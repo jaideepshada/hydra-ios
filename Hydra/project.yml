@@ -1,0 +1,53 @@
+name: Hydra
+options:
+  bundleIdPrefix: com.hydra
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: ""
+targets:
+  Hydra:
+    type: application
+    platform: iOS
+    sources:
+      - path: Hydra
+        excludes:
+          - SETUP.md
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.hydra.app
+      CODE_SIGN_ENTITLEMENTS: Hydra/Hydra.entitlements
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_CFBundleDisplayName: Hydra
+      INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES
+      INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+      INFOPLIST_KEY_NSUserNotificationsUsageDescription: "Hydra uses notifications to remind you to drink water throughout the day."
+      INFOPLIST_KEY_CFBundleURLTypes: |
+        <array>
+          <dict>
+            <key>CFBundleURLName</key>
+            <string>com.hydra.app</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+              <string>hydra</string>
+            </array>
+          </dict>
+        </array>
+    dependencies:
+      - target: HydraWidgets
+        embed: true
+  HydraWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: HydraWidgets
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.hydra.app.widgets
+      CODE_SIGN_ENTITLEMENTS: HydraWidgets/HydraWidgets.entitlements
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_CFBundleDisplayName: Hydra Widgets
+      INFOPLIST_KEY_NSExtension:
+        NSExtensionPointIdentifier: com.apple.widgetkit-extension
